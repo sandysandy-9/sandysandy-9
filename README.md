@@ -74,11 +74,11 @@
 <!--START_SECTION:latest_repos-->
 | Project | Description | Tech Used |
 |---|---|---|
+| [sampada-anaemia-survey](https://github.com/sandysandy-9/sampada-anaemia-survey) | No description | Jupyter Notebook |
+| [student-performance-ml](https://github.com/sandysandy-9/student-performance-ml) | UCI Student Performance (Mathematics G3) machine l... | Jupyter Notebook |
 | [airaware-ai](https://github.com/sandysandy-9/airaware-ai) | Intelligent Urban Air Quality Monitoring and Perso... | Python |
 | [Fit-Check-know-before-you-apply](https://github.com/sandysandy-9/Fit-Check-know-before-you-apply) | No description | HTML |
 | [AccuKnox-user-management-tests](https://github.com/sandysandy-9/AccuKnox-user-management-tests) | QA Automation Framework using Python, Playwright, ... | Python |
-| [sandysandy-9.github.io](https://github.com/sandysandy-9/sandysandy-9.github.io) | Sandeep Parise - Python Full Stack Developer & AI/... | HTML |
-| [MARROW-_CLUES_IN_DETECTION_OF_LEUKEMIA](https://github.com/sandysandy-9/MARROW-_CLUES_IN_DETECTION_OF_LEUKEMIA) | it's our final year project we have done Acute Lym... | Jupyter Notebook |
 
 <!--END_SECTION:latest_repos-->
 
