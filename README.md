@@ -74,11 +74,11 @@
 <!--START_SECTION:latest_repos-->
 | Project | Description | Tech Used |
 |---|---|---|
+| [seasathi-ai](https://github.com/sandysandy-9/seasathi-ai) | SeaSathi AI – Marine Information Assistant for Ind... | Python |
 | [sampada-anaemia-survey](https://github.com/sandysandy-9/sampada-anaemia-survey) | No description | Jupyter Notebook |
 | [student-performance-ml](https://github.com/sandysandy-9/student-performance-ml) | UCI Student Performance (Mathematics G3) machine l... | Jupyter Notebook |
 | [airaware-ai](https://github.com/sandysandy-9/airaware-ai) | Intelligent Urban Air Quality Monitoring and Perso... | Python |
 | [Fit-Check-know-before-you-apply](https://github.com/sandysandy-9/Fit-Check-know-before-you-apply) | No description | HTML |
-| [AccuKnox-user-management-tests](https://github.com/sandysandy-9/AccuKnox-user-management-tests) | QA Automation Framework using Python, Playwright, ... | Python |
 
 <!--END_SECTION:latest_repos-->
 
